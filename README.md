@@ -1,3 +1,10 @@
+<!-- PAI-SG-LINKS:BEGIN -->
+## Project Links
+
+- [Project Portal](https://statera-workshop.github.io/#repo-seg_semantic_cnn_deeplabv3)
+- [Statera Workshop Portal](https://statera-workshop.github.io/)
+<!-- PAI-SG-LINKS:END -->
+
 # SEG_Semantic_CNN_DeepLabv3
 
 **DeepLabv3 - semantic segmentation (CNN) - training and test evaluation**
